@@ -203,3 +203,42 @@ Fleet-Transport-Management/
 - School van module = completely separate product bhi ban sakta hai
 - GPS tracking integration Phase 2 mein (low-cost GPS device + SIM)
 - Truck unions aur transport companies ke owners direct target karo
+
+---
+
+## 🔐 Final Phase: Security & Licensing System (Launch Se Pehle Lazim)
+
+> **Is phase ko complete kiye baghair software sell nahi karna!**
+> **Note:** SmartFlow/TripSync jaisi same Node.js architecture.
+
+### Steps:
+
+#### Step 1 — PC ID Generation (Node.js)
+- [ ] `node-machine-id` → SHA256 → 16-char PC ID
+- [ ] Fleet size based pricing enforce karo (5 vehicles, 20 vehicles, unlimited)
+
+#### Step 2 — Trial (Server-Side, 15 days, 3 vehicles max)
+- [ ] "Trial — X days, 3 vehicles maximum"
+- [ ] Server pe register, file nahi
+
+#### Step 3 — License Activation
+- [ ] `XXXX-XXXX-XXXX-XXXX` key (Small/Medium/Large Fleet)
+- [ ] `POST /api/activate` → `{key, pc_id, fleet_size}` → encrypted save
+
+#### Step 4 — Startup Validation
+- [ ] PC ID verify + expiry + fleet size check
+- [ ] Har 3 din online + 7-din offline grace
+
+#### Step 5 — Deactivation + Lock
+#### Step 6 — Code Protection (JS obfuscator + Electron)
+#### Step 7 — Admin License Panel (fleet size track karo)
+
+### Phase Table:
+| Phase | Tasks | Status |
+|-------|-------|--------|
+| Phase 8 | PC ID + Trial (3 vehicle limit) | 🔴 Not Started |
+| Phase 8 | License activation (fleet size) | 🔴 Not Started |
+| Phase 8 | Startup validation | 🔴 Not Started |
+| Phase 8 | Deactivation + lock | 🔴 Not Started |
+| Phase 8 | Admin license panel | 🔴 Not Started |
+| Phase 8 | JS obfuscation + Electron build | 🔴 Not Started |
