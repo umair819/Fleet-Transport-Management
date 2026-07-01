@@ -145,7 +145,7 @@ TripSync-2.0 ka core logic extend kar ke yeh system ban sakta hai.
 ## 📁 Planned Folder Structure
 
 ```
-Fleet-Transport-Management/
+RouteX/
 ├── index.js                  # Main Node backend
 ├── database.js
 ├── db_config.json
